@@ -1,0 +1,21 @@
+{
+  "name": "pocket-market-rush",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Original mobile-first HTML5 arcade game prepared for YouTube Playables integration.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "package:playable": "npm run build && rm -f pocket-market-rush-playable.zip && cd dist && zip -qr ../pocket-market-rush-playable.zip ."
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7"
+  }
+}

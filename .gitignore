@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+
+# Local build/test artifacts
+dist/
+qa/
+
+# Logs and editor files
+*.log
+.idea/
+.vscode/
